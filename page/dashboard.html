@@ -1,0 +1,220 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.gx{max-width:920px;margin:0 auto;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.gx h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-xs)}
+.gx h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-xl) 0 var(--cds-gap-xs);padding-top:var(--cds-pad-md);border-top:1px solid var(--color-border-line)}
+.gx h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-lg) 0 var(--cds-gap-xs)}
+.gx .muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5}
+.gx .lede{font-size:var(--cds-font-size-body);line-height:1.6;margin:var(--cds-gap-sm) 0}
+.gx .big-lede{font-size:var(--cds-font-size-heading);line-height:1.5;margin:var(--cds-gap-md) 0}
+.gx .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-md) 0}
+.gx .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.gx .card .lbl{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.gx .card .bigv{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin:var(--cds-gap-xs) 0}
+.gx .card p{margin:var(--cds-gap-xs) 0 0;font-size:var(--cds-font-size-caption);line-height:1.5}
+.gx .tw{overflow-x:auto;margin:var(--cds-gap-sm) 0}
+.gx table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.gx th,.gx td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top;line-height:1.45}
+.gx th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.gx td.n,.gx th.n{text-align:right;white-space:nowrap}
+.gx .up{color:var(--color-ok)} .gx .dn{color:var(--color-bad)}
+.gx .chart{position:relative;min-height:200px}
+.gx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:4px 8px;font-size:var(--cds-font-size-caption);display:none;white-space:nowrap;z-index:2}
+.gx .chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.gx .box{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);margin:var(--cds-gap-md) 0}
+.gx .box p,.gx .box li{line-height:1.55}
+.gx .note{border-left:3px solid var(--color-warn);padding:var(--cds-pad-sm) var(--cds-pad-md);background:var(--color-panel);margin:var(--cds-gap-md) 0;font-size:var(--cds-font-size-caption);line-height:1.55}
+.gx ul{line-height:1.6;padding-left:1.2em;margin:var(--cds-gap-xs) 0}
+.gx dl{display:grid;grid-template-columns:minmax(110px,auto) 1fr;gap:6px 16px;margin:var(--cds-gap-sm) 0;font-size:var(--cds-font-size-caption);line-height:1.5}
+.gx dt{font-weight:var(--cds-font-weight-medium)}
+.gx dd{margin:0}
+.gx .step{display:inline-block;min-width:1.6em;height:1.6em;line-height:1.6em;text-align:center;border-radius:999px;background:var(--color-panel);border:1px solid var(--color-border-line);font-size:var(--cds-font-size-caption);margin-right:6px}
+</style>
+<div class="gx" data-read lang="en">
+
+<header id="top">
+<h1>Ghana Stock Exchange: this week, explained simply</h1>
+<p class="muted">Week of Friday 27 November to Thursday 3 December 2026 · A beginner-friendly market report built with Claude · Learning material, not financial advice</p>
+<p class="big-lede" id="takeaway">In one line: the Ghana stock market had a <b>down week</b>, falling <b data-draw="v" data-source="market" data-field="week_pct" data-where="index=GSE-CI" data-fmt="pct">—</b>, but it is still up <b data-draw="v" data-source="market" data-field="ytd_pct" data-where="index=GSE-CI" data-fmt="pct">—</b> since January, one of its best years.</p>
+<div class="box" id="howto">
+<b>How to read this page</b>
+<ul>
+<li><span class="up">Green</span> means a price went up; <span class="dn">red</span> means it went down.</li>
+<li>A stock's name is shortened to a code (a "ticker"), like <b>MTNGH</b> for MTN Ghana or <b>GCB</b> for GCB Bank.</li>
+<li>Hover over any chart to see the exact number. Unfamiliar words are explained in the glossary at the bottom.</li>
+</ul>
+</div>
+</header>
+
+<section id="big-picture">
+<h2>1. The big picture</h2>
+<p class="lede">An <b>index</b> is like a class average: instead of watching 40 stocks one by one, you watch one number that tells you how the whole group did.</p>
+<div class="cards">
+ <div class="card" id="card-ci"><div class="lbl">The whole market (GSE Composite Index)</div>
+  <div class="bigv" data-draw="v" data-source="market" data-field="close" data-where="index=GSE-CI" data-fmt="num2">—</div>
+  <p>This week: <b data-draw="v" data-source="market" data-field="week_pct" data-where="index=GSE-CI" data-fmt="pct">—</b><br>Since 1 January: <b data-draw="v" data-source="market" data-field="ytd_pct" data-where="index=GSE-CI" data-fmt="pct">—</b></p>
+  <p class="muted">Every stock on the exchange, combined into one score.</p></div>
+ <div class="card" id="card-fsi"><div class="lbl">Banks and insurers (GSE Financial Stocks Index)</div>
+  <div class="bigv" data-draw="v" data-source="market" data-field="close" data-where="index=GSE-FSI" data-fmt="num2">—</div>
+  <p>This week: <b data-draw="v" data-source="market" data-field="week_pct" data-where="index=GSE-FSI" data-fmt="pct">—</b><br>Since 1 January: <b data-draw="v" data-source="market" data-field="ytd_pct" data-where="index=GSE-FSI" data-fmt="pct">—</b></p>
+  <p class="muted">Only financial companies. They fell harder this week.</p></div>
+</div>
+<p class="lede"><b>What it means:</b> a small dip after a very strong year is normal. Investors often sell some winners near the end of the year to lock in profit ("profit-taking"), which can pull prices down for a while.</p>
+
+<h3 id="h-daily">Day by day: the whole market slipped every session</h3>
+<div class="chart" id="chart-daily" data-draw="ciline" data-source="daily"></div>
+<p class="muted">GSE Composite Index at each day's close. Four trading days, each a little lower than the one before.</p>
+</section>
+
+<section id="movers-sec">
+<h2>2. Winners and losers of the week</h2>
+<p class="lede">Each bar is one stock: how much its price changed from last Friday to Thursday. Stocks whose price did not move are left out.</p>
+<div class="chart" id="chart-movers" data-draw="moverbars" data-source="movers"></div>
+<div class="note"><b>Be careful with the biggest winner.</b> CPC rose about a quarter in one week and is up several times over in three months, with no profits to explain it. That pattern is called <b>speculation</b>: people buying because the price is rising, not because the business improved. Prices like that can fall just as fast.</div>
+</section>
+
+<section id="volume-sec">
+<h2>3. Where the trading happened (Thursday)</h2>
+<p class="lede"><b>Volume</b> is how many shares changed hands. Busy stocks are easier to buy and sell; quiet ones can jump on a single small trade.</p>
+<div class="tw"><table id="tbl-volume" data-source="volume" data-row-key="ticker"><thead><tr><th data-field="ticker">Stock</th><th data-field="shares" class="n" data-fmt="int">Shares traded</th><th data-field="value_ghs" class="n" data-fmt="ghs0">Money traded</th></tr></thead><tbody data-draw="rows"></tbody></table></div>
+<p class="muted">Notice GGBL: fewer shares than CAL, but far more money, because each GGBL share costs much more.</p>
+</section>
+
+<section id="economy">
+<h2>4. The economy in plain words</h2>
+<p class="lede">Share prices react to the wider economy. Here is what changed recently and why it matters.</p>
+<div class="tw"><table id="tbl-macro" data-source="macro" data-row-key="item"><thead><tr><th data-field="item">What</th><th data-field="value">Latest</th><th data-field="plain">In plain words</th><th data-field="source">Reported by</th></tr></thead><tbody data-draw="rows"></tbody></table></div>
+<p class="lede"><b>The simple story:</b> interest rates and inflation are falling. When a safe savings option like a Treasury bill pays less, more people look to shares for a better return, which can support prices, especially of companies that pay dividends. The flip side: banks earn less on government bills, which can squeeze bank profits next year.</p>
+</section>
+
+<section id="scorecard">
+<h2>5. Stock scorecard: the top 8</h2>
+<p class="lede">I scored 19 actively traded stocks from 0 to 100 using four simple questions, then averaged them:</p>
+<div class="box">
+<p><span class="step">1</span><b>Momentum:</b> has the price been rising?</p>
+<p><span class="step">2</span><b>Value:</b> is the price cheap compared with the company's profits and assets?</p>
+<p><span class="step">3</span><b>Income:</b> does it pay a good dividend?</p>
+<p><span class="step">4</span><b>Liquidity:</b> is it easy to buy and sell?</p>
+</div>
+<div class="tw"><table id="tbl-screen" data-source="screen" data-row-key="ticker"><thead><tr>
+<th data-field="rank" class="n">#</th><th data-field="ticker">Stock</th><th data-field="score" class="n">Score /100</th><th data-field="price" class="n" data-fmt="num2">Price GH¢</th><th data-field="chg_12w_pct" class="n" data-fmt="pct">Last 12 weeks</th><th data-field="pe" class="n" data-fmt="num1">P/E</th><th data-field="div_yield_pct" class="n" data-fmt="pct1">Dividend yield</th><th data-field="avg_value_ghs" class="n" data-fmt="short">Traded per day</th></tr></thead><tbody data-draw="rows"></tbody></table></div>
+<ul id="why">
+<li><b>EGH (Ecobank Ghana)</b> ranks first: cheap compared with its profits, pays a dividend, and is the easiest stock to trade. Its weak spot is a falling price.</li>
+<li><b>MTNGH (MTN Ghana)</b> pays one of the best dividends among busy stocks, but its price is high compared with its assets.</li>
+<li><b>EGL (Enterprise Group)</b> has the strongest recent price trend, but trades only a little each day.</li>
+<li><b>TOTAL</b> pays the highest dividend of the group, but its price is expensive compared with its assets.</li>
+</ul>
+<p class="note">A score is a starting point for research, not a buy list. Some profit and dividend figures are estimates, so treat P/E and yield as approximate.</p>
+</section>
+
+<section id="calendar-sec">
+<h2>6. Dates to watch</h2>
+<div class="tw"><table id="tbl-calendar" data-source="calendar" data-row-key="event"><thead><tr><th data-field="date">Date</th><th data-field="kind">Type</th><th data-field="event">Event</th><th data-field="detail">What it means</th></tr></thead><tbody data-draw="rows"></tbody></table></div>
+</section>
+
+<section id="lesson">
+<h2>7. Lesson of the week: liquidity</h2>
+<p class="lede"><b>Liquidity</b> means how easily you can buy or sell a stock without moving its price. Think of selling a phone: in a busy market with many buyers you get a fair price fast; in a quiet village you may have to drop your price or wait.</p>
+<p class="lede">On big exchanges, millions of shares trade every minute. On the GSE, many stocks trade only a few hundred or thousand shares a day. This week GCB Bank fell about 9% on Thursday after only about 1,500 shares traded. One small seller moved the price for everyone.</p>
+<ul>
+<li><b>Lesson 1:</b> in a quiet stock, the "last price" is just the last small trade, not what the whole market believes.</li>
+<li><b>Lesson 2:</b> check the "Traded per day" column before buying. Low numbers mean it may be hard to sell later.</li>
+<li><b>Lesson 3:</b> use a <b>limit order</b> (you set the price) instead of a market order on quiet stocks.</li>
+</ul>
+</section>
+
+<section id="glossary">
+<h2>Glossary</h2>
+<dl>
+<dt>Index</dt><dd>One number that tracks a group of stocks, like a class average.</dd>
+<dt>Ticker</dt><dd>A stock's short code, e.g. MTNGH = MTN Ghana.</dd>
+<dt>P/E ratio</dt><dd>Price ÷ profit per share. Roughly, how many years of today's profit you pay for. Lower can mean cheaper.</dd>
+<dt>Dividend yield</dt><dd>The yearly cash a company pays you, as a % of the share price. 5% means GH¢5 a year for every GH¢100 invested.</dd>
+<dt>Volume</dt><dd>How many shares were bought and sold.</dd>
+<dt>Liquidity</dt><dd>How easy it is to buy or sell without moving the price.</dd>
+<dt>Policy rate</dt><dd>The Bank of Ghana's main interest rate. It guides what banks charge for loans.</dd>
+<dt>Treasury bill</dt><dd>A short loan you give the government, which pays you interest. Seen as very safe.</dd>
+<dt>IPO</dt><dd>When a company sells its shares to the public for the first time.</dd>
+<dt>Speculation</dt><dd>Buying because a price is rising, not because the business got better.</dd>
+</dl>
+</section>
+
+<footer id="foot">
+<div class="box" id="built">
+<b>How this was built with Claude</b>
+<p>Claude collected official closing prices from the Ghana Stock Exchange and economic news from Ghanaian outlets, cleaned and calculated the numbers in Python, scored the stocks, and turned it all into this page. Open <b>Sources</b> beside the page to see where every number came from.</p>
+</div>
+<p class="note">Prices are official GSE closes for Thursday 3 December 2026 (Friday's list was not yet published). News figures come from the outlets named and were not independently checked. This is for learning only, not financial advice.</p>
+</footer>
+</div>
+<script>
+(function(){
+  const F={
+    pct:v=>(v>0?'+':v<0?'−':'')+d3.format('.1f')(Math.abs(v))+'%', pct1:v=>d3.format('.1f')(v)+'%',
+    ghs0:v=>'GH¢'+d3.format(',.0f')(v),
+    num1:v=>d3.format('.1f')(v), num2:v=>d3.format(',.2f')(v), int:v=>d3.format(',')(Math.round(v)),
+    short:v=>'GH¢'+d3.format('.3~s')(v).replace('G','B')
+  };
+  window.gxFmt=(f,v)=>{ if(v===null||v===undefined||v==='') return '–'; return (F[f]&&typeof v==='number')?F[f](v):String(v); };
+  window.gxSign=(f,v)=>f==='pct'&&typeof v==='number'?(v>0?'up':v<0?'dn':''):'';
+  function findRow(rows,where){ if(!where) return rows[0]; const [k,val]=where.split('='); const vv=decodeURIComponent(val); return rows.find(r=>String(r[k])===vv); }
+  function tipOf(el){ let t=el.querySelector('.tip'); if(!t){ t=document.createElement('div'); t.className='tip'; el.append(t);} return t; }
+
+  dash.draw('v',el=>{
+    const d=dash.data(el.dataset.source);
+    el.classList.remove('up','dn');
+    if(d.status!=='ok'){ el.textContent='—'; return; }
+    const r=findRow(d.data,el.dataset.where); const v=r?r[el.dataset.field]:null;
+    el.textContent=gxFmt(el.dataset.fmt,v);
+    const s=gxSign(el.dataset.fmt,v); if(s) el.classList.add(s);
+  });
+
+  dash.draw('rows',tb=>{
+    const tbl=tb.closest('table'); const d=dash.data(tbl.dataset.source);
+    const ths=[...tbl.querySelectorAll('thead th')];
+    if(d.status!=='ok'){ const tr=document.createElement('tr'); const td=document.createElement('td'); td.colSpan=ths.length; td.textContent=d.status==='error'?'This table failed to load.':'—'; tr.append(td); tb.replaceChildren(tr); return; }
+    const key=tbl.dataset.rowKey;
+    tb.replaceChildren(...d.data.map(r=>{ const tr=document.createElement('tr'); tr.dataset.key=encodeURIComponent(String(r[key]));
+      ths.forEach(th=>{ const td=document.createElement('td'); const f=th.dataset.fmt; const v=r[th.dataset.field]; td.textContent=gxFmt(f,v);
+        if(th.classList.contains('n')) td.classList.add('n'); const s=gxSign(f,v); if(s) td.classList.add(s); tr.append(td); });
+      return tr; }));
+  });
+
+  dash.draw('ciline',el=>{
+    const d=dash.data('daily');
+    if(d.status!=='ok'){ el.textContent=d.status==='error'?'Chart failed to load.':'—'; return; }
+    el.replaceChildren(); const rows=d.data.map(r=>({...r,dt:new Date(r.date+'T00:00:00Z')}));
+    const W=el.clientWidth||360,H=220,m={l:56,r:16,t:12,b:28};
+    const x=d3.scaleUtc().domain(d3.extent(rows,r=>r.dt)).range([m.l,W-m.r]);
+    const y=d3.scaleLinear().domain(d3.extent(rows,r=>r.gse_ci)).nice().range([H-m.b,m.t]);
+    const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','GSE Composite Index daily close, 27 Nov to 3 Dec 2026, falling each day');
+    svg.append('g').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickValues(rows.map(r=>r.dt)).tickFormat(d3.utcFormat('%a %d'))).call(g=>g.selectAll('line,path').style('stroke','var(--cds-chart-axis)'));
+    svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format(',.0f'))).call(g=>g.selectAll('line,path').style('stroke','var(--cds-chart-axis)'));
+    svg.append('path').datum(rows).attr('d',d3.line().x(r=>x(r.dt)).y(r=>y(r.gse_ci))).style('fill','none').style('stroke','var(--color-bad)').style('stroke-width',2);
+    const tip=tipOf(el);
+    svg.selectAll('circle').data(rows).join('circle').attr('cx',r=>x(r.dt)).attr('cy',r=>y(r.gse_ci)).attr('r',5).style('fill','var(--color-bad)')
+      .on('pointermove',(e,r)=>{ const [px,py]=d3.pointer(e,el); tip.style.display='block'; tip.style.left=Math.max(0,Math.min(px+10,W-180))+'px'; tip.style.top=(py+10)+'px'; tip.textContent=`${d3.utcFormat('%a %d %b')(r.dt)}: ${d3.format(',.2f')(r.gse_ci)}`; })
+      .on('pointerleave',()=>{ tip.style.display='none'; });
+  });
+
+  dash.draw('moverbars',el=>{
+    const d=dash.data('movers');
+    if(d.status!=='ok'){ el.textContent=d.status==='error'?'Chart failed to load.':'—'; return; }
+    el.replaceChildren();
+    const rows=d.data.slice().sort((a,b)=>b.week_pct-a.week_pct);
+    const W=el.clientWidth||360, bh=22, m={l:84,r:56,t:4,b:4}, H=m.t+m.b+rows.length*bh;
+    const ext=d3.max(rows,r=>Math.abs(r.week_pct));
+    const x=d3.scaleLinear().domain([-ext,ext]).range([m.l,W-m.r]);
+    const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Weekly price change by stock, biggest riser CPC, biggest faller KASA');
+    svg.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',0).attr('y2',H).style('stroke','var(--cds-chart-axis)');
+    const g=svg.selectAll('g.r').data(rows).join('g').attr('class','r').attr('transform',(r,i)=>`translate(0,${m.t+i*bh})`);
+    g.append('text').attr('x',m.l-8).attr('y',bh/2+4).attr('text-anchor','end').text(r=>r.ticker);
+    g.append('rect').attr('x',r=>x(Math.min(0,r.week_pct))).attr('y',4).attr('height',bh-8).attr('width',r=>Math.max(1,Math.abs(x(r.week_pct)-x(0)))).style('fill',r=>r.week_pct>=0?'var(--color-ok)':'var(--color-bad)');
+    g.append('text').attr('x',r=>r.week_pct>=0?x(r.week_pct)+4:x(0)+4).attr('y',bh/2+4).text(r=>gxFmt('pct',r.week_pct));
+    const tip=tipOf(el);
+    g.on('pointermove',(e,r)=>{ const [px,py]=d3.pointer(e,el); tip.style.display='block'; tip.style.left=Math.max(0,Math.min(px+10,W-200))+'px'; tip.style.top=(py+10)+'px'; tip.textContent=`${r.ticker}: GH¢${d3.format(',.2f')(r.prev)} → GH¢${d3.format(',.2f')(r.close)} (${gxFmt('pct',r.week_pct)})`; })
+     .on('pointerleave',()=>{ tip.style.display='none'; });
+  });
+})();
+</script>

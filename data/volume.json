@@ -1,0 +1,45 @@
+{
+ "rows": [
+  {
+   "ticker": "CAL",
+   "shares": 491999,
+   "value_ghs": 366019.86
+  },
+  {
+   "ticker": "KASA",
+   "shares": 217386,
+   "value_ghs": 314521.51
+  },
+  {
+   "ticker": "ETI",
+   "shares": 160221,
+   "value_ghs": 191922.8
+  },
+  {
+   "ticker": "GGBL",
+   "shares": 100001,
+   "value_ghs": 1060010.55
+  },
+  {
+   "ticker": "CPC",
+   "shares": 66552,
+   "value_ghs": 105152.16
+  },
+  {
+   "ticker": "SIC",
+   "shares": 59748,
+   "value_ghs": 246950.2
+  },
+  {
+   "ticker": "MTNGH",
+   "shares": 59388,
+   "value_ghs": 388630.63
+  }
+ ],
+ "meta": [
+  {
+   "label": "Source",
+   "value": "gse.com.gh, Thursday 3 Dec 2026 session only."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "rows": [
+  {
+   "ticker": "CPC",
+   "prev": 1.27,
+   "close": 1.58,
+   "week_pct": 24.4
+  },
+  {
+   "ticker": "FAB",
+   "prev": 7.6,
+   "close": 8.2,
+   "week_pct": 7.9
+  },
+  {
+   "ticker": "MMH",
+   "prev": 0.18,
+   "close": 0.19,
+   "week_pct": 5.6
+  },
+  {
+   "ticker": "CAL",
+   "prev": 0.73,
+   "close": 0.74,
+   "week_pct": 1.4
+  },
+  {
+   "ticker": "SOGEGH",
+   "prev": 4.6,
+   "close": 4.65,
+   "week_pct": 1.1
+  },
+  {
+   "ticker": "TOTAL",
+   "prev": 34.8,
+   "close": 34.86,
+   "week_pct": 0.2
+  },
+  {
+   "ticker": "GGBL",
+   "prev": 10.66,
+   "close": 10.6,
+   "week_pct": -0.6
+  },
+  {
+   "ticker": "CLYD",
+   "prev": 3.57,
+   "close": 3.53,
+   "week_pct": -1.1
+  },
+  {
+   "ticker": "EGH",
+   "prev": 35.0,
+   "close": 34.0,
+   "week_pct": -2.9
+  },
+  {
+   "ticker": "FML",
+   "prev": 12.6,
+   "close": 12.0,
+   "week_pct": -4.8
+  },
+  {
+   "ticker": "ETI",
+   "prev": 1.25,
+   "close": 1.18,
+   "week_pct": -5.6
+  },
+  {
+   "ticker": "DASPHARMA",
+   "prev": 0.88,
+   "close": 0.82,
+   "week_pct": -6.8
+  },
+  {
+   "ticker": "ZEN",
+   "prev": 9.01,
+   "close": 8.33,
+   "week_pct": -7.5
+  },
+  {
+   "ticker": "SIC",
+   "prev": 4.49,
+   "close": 4.13,
+   "week_pct": -8.0
+  },
+  {
+   "ticker": "GCB",
+   "prev": 39.93,
+   "close": 36.15,
+   "week_pct": -9.5
+  },
+  {
+   "ticker": "GOIL",
+   "prev": 5.7,
+   "close": 5.15,
+   "week_pct": -9.6
+  },
+  {
+   "ticker": "ACCESS",
+   "prev": 18.75,
+   "close": 16.9,
+   "week_pct": -9.9
+  },
+  {
+   "ticker": "IIL",
+   "prev": 0.55,
+   "close": 0.49,
+   "week_pct": -10.9
+  },
+  {
+   "ticker": "KASA",
+   "prev": 1.67,
+   "close": 1.43,
+   "week_pct": -14.4
+  }
+ ],
+ "meta": [
+  {
+   "label": "Source",
+   "value": "GSE official daily closes (gse.com.gh), Thursday 3 Dec 2026 vs Friday 27 Nov 2026. Friday 4 Dec closes were not published when this was built. Stocks whose price did not change are left out."
+  }
+ ]
+}

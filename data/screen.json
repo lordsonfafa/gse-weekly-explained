@@ -1,0 +1,102 @@
+{
+ "rows": [
+  {
+   "rank": 1,
+   "ticker": "EGH",
+   "price": 34.0,
+   "chg_12w_pct": -10.5,
+   "pe": 5.8,
+   "pb": 1.48,
+   "div_yield_pct": 3.6,
+   "avg_value_ghs": 8604164,
+   "score": 75
+  },
+  {
+   "rank": 2,
+   "ticker": "MTNGH",
+   "price": 6.54,
+   "chg_12w_pct": -4.8,
+   "pe": 10.9,
+   "pb": 7.98,
+   "div_yield_pct": 7.3,
+   "avg_value_ghs": 6227655,
+   "score": 72
+  },
+  {
+   "rank": 3,
+   "ticker": "EGL",
+   "price": 8.4,
+   "chg_12w_pct": 20.0,
+   "pe": 5.0,
+   "pb": 0.91,
+   "div_yield_pct": 1.9,
+   "avg_value_ghs": 56855,
+   "score": 72
+  },
+  {
+   "rank": 4,
+   "ticker": "GCB",
+   "price": 36.15,
+   "chg_12w_pct": -13.9,
+   "pe": 3.8,
+   "pb": 1.33,
+   "div_yield_pct": 2.8,
+   "avg_value_ghs": 1570698,
+   "score": 69
+  },
+  {
+   "rank": 5,
+   "ticker": "CAL",
+   "price": 0.74,
+   "chg_12w_pct": 4.2,
+   "pe": 6.2,
+   "pb": 1.65,
+   "div_yield_pct": 0.0,
+   "avg_value_ghs": 201465,
+   "score": 60
+  },
+  {
+   "rank": 6,
+   "ticker": "GGBL",
+   "price": 10.6,
+   "chg_12w_pct": -0.9,
+   "pe": 11.6,
+   "pb": 3.23,
+   "div_yield_pct": 0.9,
+   "avg_value_ghs": 267029,
+   "score": 59
+  },
+  {
+   "rank": 7,
+   "ticker": "TOTAL",
+   "price": 34.86,
+   "chg_12w_pct": -7.8,
+   "pe": 13.1,
+   "pb": 8.69,
+   "div_yield_pct": 9.2,
+   "avg_value_ghs": 62722,
+   "score": 57
+  },
+  {
+   "rank": 8,
+   "ticker": "SIC",
+   "price": 4.13,
+   "chg_12w_pct": -23.9,
+   "pe": 8.6,
+   "pb": 0.94,
+   "div_yield_pct": 2.4,
+   "avg_value_ghs": 106784,
+   "score": 55
+  }
+ ],
+ "meta": [
+  {
+   "label": "Method",
+   "value": "19 GSE stocks that traded on the sampled days, each ranked 0–100 within the group on four things: momentum (price trend over 4 and 12 weeks), value (P/E and P/B, lower is better), income (dividend yield) and liquidity (average GH¢ traded a day). Score = simple average of the four. Top 8 shown."
+  },
+  {
+   "label": "Data",
+   "value": "Prices from gse.com.gh closes on 3 Dec, 5 Nov and 10 Sep 2026; earnings, book value and dividends from stockanalysis.com (Sep–Dec 2026), some implied from stated ratios. Treat P/E, P/B and yield as approximate."
+  }
+ ]
+}

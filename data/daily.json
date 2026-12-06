@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "date": "2026-11-27",
+   "gse_ci": 13796.62
+  },
+  {
+   "date": "2026-11-30",
+   "gse_ci": 13726.36
+  },
+  {
+   "date": "2026-12-01",
+   "gse_ci": 13714.58
+  },
+  {
+   "date": "2026-12-02",
+   "gse_ci": 13669.72
+  },
+  {
+   "date": "2026-12-03",
+   "gse_ci": 13570.55
+  }
+ ],
+ "meta": [
+  {
+   "label": "Source",
+   "value": "GSE Daily Market Summary (Equities)."
+  }
+ ]
+}

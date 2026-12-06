@@ -1,0 +1,28 @@
+{
+ "rows": [
+  {
+   "index": "GSE-CI",
+   "name": "Whole market (Composite Index)",
+   "close": 13570.55,
+   "prev_week": 13796.62,
+   "end_2025": 8770.25,
+   "week_pct": -1.64,
+   "ytd_pct": 54.73
+  },
+  {
+   "index": "GSE-FSI",
+   "name": "Banks and insurers (Financial Stocks Index)",
+   "close": 6730.47,
+   "prev_week": 6930.0,
+   "end_2025": 4647.17,
+   "week_pct": -2.88,
+   "ytd_pct": 44.83
+  }
+ ],
+ "meta": [
+  {
+   "label": "Source",
+   "value": "GSE Daily Market Summary: 3 Dec 2026 vs 27 Nov 2026 and 31 Dec 2025."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "rows": [
+  {
+   "item": "Bank of Ghana policy rate",
+   "value": "11.0%",
+   "plain": "The central bank cut its main interest rate from 14% on 18 Nov. Cheaper borrowing usually helps businesses and share prices.",
+   "source": "Graphic Online"
+  },
+  {
+   "item": "Inflation (November)",
+   "value": "5.4%",
+   "plain": "Prices in shops rose 5.4% over a year, slightly slower than October's 5.5%.",
+   "source": "3News"
+  },
+  {
+   "item": "91-day Treasury bill",
+   "value": "about 4.5–4.7%",
+   "plain": "What the government pays to borrow for 3 months. Low T-bill returns push savers to look at shares instead.",
+   "source": "3News"
+  },
+  {
+   "item": "Cedi",
+   "value": "GH¢11.81 per US$",
+   "plain": "The exchange rate at Thursday's close.",
+   "source": "3News"
+  },
+  {
+   "item": "Foreign reserves",
+   "value": "US$12.1bn",
+   "plain": "Enough to pay for about 4.4 months of imports; down from US$13.8bn at the end of 2025.",
+   "source": "Graphic Online"
+  },
+  {
+   "item": "Bad bank loans",
+   "value": "13.1%",
+   "plain": "Share of bank loans not being repaid, down from 19.5%. Healthier banks.",
+   "source": "Graphic Online"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Note",
+   "value": "As reported in the named Ghanaian news articles, late Nov to 3 Dec 2026; not independently verified."
+  }
+ ]
+}

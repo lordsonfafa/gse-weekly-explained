@@ -1,0 +1,46 @@
+{
+ "rows": [
+  {
+   "date": "2026-12-09",
+   "kind": "New listing",
+   "event": "Fidelity Bank Ghana IPO closes",
+   "detail": "160m shares at GH¢10; minimum 500 shares (GH¢5,000)"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "Dividend",
+   "event": "MTN Ghana interim dividend paid",
+   "detail": "GH¢0.03 per share, to people who held shares on 26 Nov"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "Economy",
+   "event": "Treasury bill auction",
+   "detail": "Government wants GH¢7.00bn after four weeks of weak demand"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "Dividend",
+   "event": "TotalEnergies register closes (to 11 Dec)",
+   "detail": "GH¢0.887 per share; buying now is too late to qualify; paid from 15 Dec"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Offer",
+   "event": "Chai Energy preference share offer closes",
+   "detail": "7% preference shares at GH¢12; minimum 100 shares"
+  },
+  {
+   "date": "2027-01",
+   "kind": "Economy",
+   "event": "Next Bank of Ghana rate meeting",
+   "detail": "January 2027, date to be confirmed"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Sources",
+   "value": "Graphic Online, MyJoyOnline, 3News."
+  }
+ ]
+}
